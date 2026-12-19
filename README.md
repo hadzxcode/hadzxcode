@@ -71,46 +71,6 @@
 
 <br>
 
-<!-- ============ FEATURED PROJECT ============ -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:ffffff,100:0d1117&height=3" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1500&color=FFFFFF&center=true&vCenter=true&width=600&height=60&lines=%3E+cat+featured_project.md;%3E+mission+in+progress..." alt="Featured Project" />
-
-</div>
-
-```bash
-┌──(hadzxcode㉿cat-bot)-[~/projects/sorsinggih]
-└─$ ./info.sh
-
-  [ PROJECT ]  Anu bang
-  [ ABOUT   ]  Anu pokoknya
-  [ STACK   ]  Anu
-  [ STATUS  ]  ● ONLINE — still building, still improving
-
-└─$ _
-```
-
-<br>
-
-<!-- ============ [BARU] CREW + ROADMAP + BOOT LOG ============ -->
-<div align="center">
-
-<img src="scan-divider.svg" width="100%" alt="divider" />
-
-<!-- <img src="hud-cards.svg" width="100%" alt="The crew" /> -->
-
-<img src="hud-roadmap.svg" width="100%" alt="Roadmap" />
-
-<img src="scan-divider.svg" width="100%" alt="divider" />
-
-<img src="boot-log.svg" width="100%" alt="Boot log" />
-
-</div>
-
-<br>
-
 <!-- ============ FOOTER ============ -->
 <div align="center">
 
